@@ -6,7 +6,7 @@ layout: default
 
 ## Publications
 
-22\. ["Where Does the Marginal Methane Molecule Come From? Implications of LNG Exports for US Natural Gas Supply and Methane Emissions"](https://www.sciencedirect.com/science/article/pii/S0095069626001646). _Journal of Environmental Economics and Management_ 141 (January 2027): 103444. Also available [here](https://www.dropbox.com/scl/fi/0r1ulcefprkd5ybs9v1ex/Prest-2026-Marginal-Methane-Molecule.pdf?rlkey=xy8khpcuz7vq58hkbhnt17hmo\&dl=1) and as a preprint via  [RFF](https://www.rff.org/publications/working-papers/where-does-the-marginal-methane-molecule-come-from-implications-of-lng-exports-for-us-natural-gas-supply-and-methane-emissions/)
+22\. ["Where Does the Marginal Methane Molecule Come From? Implications of LNG Exports for US Natural Gas Supply and Methane Emissions"](https://www.sciencedirect.com/science/article/pii/S0095069626001646). _Journal of Environmental Economics and Management_ 141 (January 2027): 103444. Also available [here](https://www.dropbox.com/scl/fi/0r1ulcefprkd5ybs9v1ex/Prest-2026-Marginal-Methane-Molecule.pdf?rlkey=xy8khpcuz7vq58hkbhnt17hmo\&dl=1) and as a preprint via  [RFF](https://www.rff.org/publications/working-papers/where-does-the-marginal-methane-molecule-come-from-implications-of-lng-exports-for-us-natural-gas-supply-and-methane-emissions/).
 
 21\. ["Incorporating air quality health impacts into the social cost of carbon"](https://www.nature.com/articles/s41558-026-02653-6), with Cora Kingdon, Kevin R. Cromar, Susan C. Anenberg, Gaige Hunter Kerr, Kristine Rabii and David Anthoff. _Nature Climate Change_ (2026).
 
